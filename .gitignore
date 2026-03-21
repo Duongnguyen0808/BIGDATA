@@ -1,0 +1,7 @@
+Data/
+accepted_2007_to_2018q4.csv/
+rejected_2007_to_2018q4.csv/
+bank_marketing/
+*.zip
+*.csv
+*.parquet
